@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "772945587737",
+    "project_id": "theme-wallpaper-dev",
+    "storage_bucket": "theme-wallpaper-dev.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:772945587737:android:103a882c2e5cea052b0488",
+        "android_client_info": {
+          "package_name": "com.rootstrap"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAiM623aa4Hc7sVVqXQMpCgShXBl9DEoGo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
